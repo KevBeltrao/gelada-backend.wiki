@@ -5,5 +5,5 @@
   - Front-end
   - Back-end
 - Git patterns
-  - [Commits](/Git-patterns#commits)
-  - [Pull requests](/Git-patterns#pull-requests)
+  - [Commits](../Git-patterns#commits)
+  - [Pull requests](../Git-patterns#pull-requests)
