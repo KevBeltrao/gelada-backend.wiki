@@ -1,4 +1,4 @@
-# Commits ✏️ 
+# Commits
 ## Patterns
 - All commits must be "SignOff", so use **"commit -sm"**
 - Use **imperative** verbs ("Add feature" instead of "Adding feature" or "Added feature")
@@ -27,7 +27,7 @@ Emoji | Code | Commit Type
 :scissors: | `:scissors:` | Legacy code removal
 :milky_way: | `:milky_way:` | Add images/icons
 
-# Pull Requests 🆙 
+# Pull Requests
 - Pull requests should describe with **details** what have you **done** and how to **test**
 - Remember to assign the other members as **reviewers**
 - Only merge when your pull request has **at least 2 approvals** 
